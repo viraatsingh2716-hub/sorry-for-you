@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For You ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="card">
+
+<p id="topText"></p>
+
+<img id="gif" src="cat1.gif" class="cat">
+
+<p id="bottomText"></p>
+
+<h2 id="text">
+There's something for you ❤️
+</h2>
+
+<p id="nickname">Mera Phool Sa Balak 🌸🤍</p>
+
+<p id="question">Will you see it?</p>
+
+<div class="buttons">
+
+<button class="yes" onclick="nextStep()">
+Yes ❤️
+</button>
+
+<button class="no" id="noBtn">
+No 🥺
+</button>
+
+<button id="listenBtn" class="yes" style="display:none;" onclick="nextStep()">
+Listen More ❤️
+</button>
+
+<button id="nextBtn" class="yes" style="display:none;" onclick="nextStep()">
+Next ➜
+</button>
+
+<button id="moreBtn" class="yes" style="display:none;" onclick="nextStep()">
+More Surprise 🎁
+</button>
+
+</div>
+
+<div id="promisePage" style="display:none;">
+
+<h2>My Promises To You ❤️</h2>
+
+<div class="promise">
+    <div class="msg">I promise to always listen to you ❤️</div>
+    <div class="cover" onclick="revealPromise(this)">Tap to Reveal 💖</div>
+</div>
+
+<div class="promise">
+    <div class="msg">I promise to never leave your side 🥺</div>
+    <div class="cover" onclick="revealPromise(this)">Tap to Reveal 💖</div>
+</div>
+
+<div class="promise">
+    <div class="msg">I promise to make you smile every day 😊</div>
+    <div class="cover" onclick="revealPromise(this)">Tap to Reveal 💖</div>
+</div>
+
+<div class="promise">
+    <div class="msg">I promise to love you forever 💞</div>
+    <div class="cover" onclick="revealPromise(this)">Tap to Reveal 💖</div>
+</div>
+
+<button id="promiseMoreBtn" style="display:none;" onclick="showDateQuestion()">
+    More Surprise ❤️
+</button>
+
+</div>
+
+
+</div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
